@@ -15,6 +15,14 @@ The question is not whether a token can become a company by force of narrative. 
 
 **Constraints:** no acquisitions; minimum funding rounds; evidence before escalation.
 
+## The first competition
+
+We are looking for competitors to launch the first Speedrun cohort in **October 2026**. This is for pro mathletes and adjacent competitors who want to show the world how good they can be—and how fast they can move when the work is structured for speed.
+
+The bootcamp costs **$250 for the first spot** and rises by **$50 for every spot sold**. Seat price is intentionally legible: scarcity is a public counter, not a hidden sales tactic. The current seat number and next price should be shown before enrollment is enabled.
+
+[See the five-week bootcamp →](/speedrun/bootcamp/)
+
 ## The stages
 
 1 — **Question** — What deserves to exist?

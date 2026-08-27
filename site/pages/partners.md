@@ -19,6 +19,20 @@ Partners are part of the operating network: tools, platforms, collaborators, and
 
 This is a tracked partner link. Outbound clicks are not the same as conversions, and the discount should be confirmed at checkout.
 
+## ElevenLabs
+
+[ElevenLabs](https://try.elevenlabs.io/ewgflby0876m) is our recommended vendor for AI voice and audio tools. Build In Public University is participating in the ElevenLabs startup program, and this is an affiliate link.
+
+[Try ElevenLabs →](https://try.elevenlabs.io/ewgflby0876m)
+
+We may earn a commission if you sign up through this link. The recommendation reflects fit for our work, not a claim that ElevenLabs is the right tool for every project.
+
+## Gildre
+
+[Gildre](https://www.gildre.com/referral) is another referral path in our partner network. If you’re interested in Gildre, ask us to write the referral directly.
+
+[Explore Gildre →](https://www.gildre.com/referral)
+
 ## Partner standard
 
 We should be able to state what the partner does, why it is relevant, what relationship exists, what is being measured, and what the university is not claiming.

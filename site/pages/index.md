@@ -11,6 +11,10 @@ A curiosity-powered university for people attempting to move from speculative ex
 
 [Enter the Speedrun →](/speedrun/) [Explore Beamline →](/beamline/)
 
+## First competition: October 2026
+
+We are looking for pro mathletes and adjacent competitors for the first five-week Speedrun bootcamp. The first spot is **$250**; every spot sold raises the next price by **$50**. [See the five-week program →](/speedrun/bootcamp/)
+
 ## The experiment
 
 Can a company move faster when its public record, ownership structure, reporting, metrics, and governance are designed from Day 1?
